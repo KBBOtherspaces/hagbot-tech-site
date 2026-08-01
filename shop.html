@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HOTBOT Shop — hagBOT.tech</title>
+<meta name="description" content="The HOTBOT Shop: Barb's robot firefighter calendar and other hagTECH merch.">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon.png" type="image/png" sizes="32x32">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="page-shell">
+
+  <div class="monitor">
+    <div class="monitor-glow" aria-hidden="true"></div>
+
+    <div class="browser-frame">
+      <div class="title-bar">
+        <div class="title-bar-dots">
+          <span class="dot dot-pink"></span>
+          <span class="dot dot-yellow"></span>
+          <span class="dot dot-green"></span>
+        </div>
+        <div class="title-bar-label">hagBOT.tech — Barb Browser 4.0</div>
+        <div class="title-bar-nav" aria-hidden="true">
+          <span>&#9664;</span><span>&#9654;</span><span>&#8635;</span>
+        </div>
+      </div>
+
+      <div class="address-bar">
+        <span class="address-lock">&#128274;</span>
+        <span class="address-text">https://hagbot.tech/shop</span>
+        <span class="address-go">GO</span>
+      </div>
+
+      <div class="loading-bar" id="loadingBar" aria-hidden="true">
+        <div class="loading-fill" id="loadingFill"></div>
+        <div class="loading-label">LOADING THE MERCH TABLE&hellip;</div>
+      </div>
+
+      <div class="screen" id="screen">
+        <div class="crt-overlay" aria-hidden="true"></div>
+
+        <div class="marquee-wrap">
+          <div class="marquee">
+            <span>&#9733; EVERYTHING IS FREE UNTIL IT ISN'T &#9733; PRINT THE CALENDAR, ANGER YOUR HOA &#9733; NEW MERCH DROPS WHEN BARB FEELS LIKE IT &#9733; TUPPERWARE SOLD SEPARATELY &#9733; EVERYTHING IS FREE UNTIL IT ISN'T &#9733; PRINT THE CALENDAR, ANGER YOUR HOA &#9733; NEW MERCH DROPS WHEN BARB FEELS LIKE IT &#9733; TUPPERWARE SOLD SEPARATELY &#9733;</span>
+          </div>
+        </div>
+
+        <header class="site-header">
+          <a href="index.html" class="brand">
+            <span class="brand-hag">hagTECH</span><span class="brand-bot">.BOT</span>
+          </a>
+          <nav class="site-nav" id="siteNav">
+            <a href="index.html#directory">Directory</a>
+            <a href="index.html#webring">Webring</a>
+            <a href="index.html#about">About Barb</a>
+            <a href="shop.html" aria-current="page">Shop</a>
+          </nav>
+          <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </header>
+
+        <!-- shop hero -->
+        <section class="hero">
+          <div class="shop-hero-text">
+            <p class="eyebrow">hagTECH presents</p>
+            <h1 class="hero-title">HOTBOT<span class="dim"> Shop</span></h1>
+            <p class="hero-sub">merch for people who understand the assignment</p>
+            <p class="hero-bio">
+              Everything here is real, printable, wearable, or at least conceptually
+              available. The calendar exists right now. Everything else is a preview
+              of what's coming out of the cauldron next.
+            </p>
+          </div>
+        </section>
+
+        <!-- product grid -->
+        <section class="shop" id="shop-grid">
+          <h2 class="section-title"><span>//</span> THE MERCH TABLE</h2>
+          <p class="section-sub">click responsibly. refunds are not a Barb concept.</p>
+
+          <div class="product-grid">
+
+            <article class="product product-featured">
+              <span class="product-badge live">AVAILABLE NOW</span>
+              <img src="assets/img/hotbot_calendar_cover.png" alt="HOTBOT 2027 robot firefighter calendar cover" class="product-image">
+              <div class="product-body">
+                <h3 class="product-name">HOTBOT 2027 Calendar</h3>
+                <p class="product-desc">
+                  Twelve months of robot firefighters, hand-assembled from vintage tin toys
+                  and questionable decisions. Grid, pin-up, and scrap-drawer collage
+                  formats, one per fiscal quarter of your sanity.
+                </p>
+                <div class="product-meta">
+                  <span class="product-price">$24.00</span>
+                  <span class="product-tag">print-ready PDF</span>
+                </div>
+                <div class="product-ctas">
+                  <a href="assets/pdf/hotbot-calendar-2027-preview.pdf" target="_blank" rel="noopener" class="btn btn-ghost">Preview PDF</a>
+                  <a href="#" class="btn btn-primary" data-coming-soon="true">Order a Print &rarr;</a>
+                </div>
+              </div>
+            </article>
+
+            <article class="product is-disabled">
+              <span class="product-badge soon">BREWING</span>
+              <div class="product-mock product-mock--sheet">
+                <img src="assets/hagmoji/diamond_tears.png" alt="">
+                <img src="assets/hagmoji/melted_barbie.png" alt="">
+                <img src="assets/hagmoji/facelift.png" alt="">
+                <img src="assets/hagmoji/dumpster_fire.png" alt="">
+              </div>
+              <div class="product-body">
+                <h3 class="product-name">HAGmoji Sticker Sheet</h3>
+                <p class="product-desc">A vinyl sheet of the full glyph set. Suburban decay, portable.</p>
+                <div class="product-meta">
+                  <span class="product-price">$9.00</span>
+                  <span class="product-tag">vinyl</span>
+                </div>
+                <a href="#" class="btn btn-ghost" data-coming-soon="true">Notify Me</a>
+              </div>
+            </article>
+
+            <article class="product is-disabled">
+              <span class="product-badge soon">BREWING</span>
+              <div class="product-mock product-mock--tote">
+                <div class="tote-shape">
+                  <img src="assets/hagmoji/dumpster_fire.png" alt="">
+                </div>
+              </div>
+              <div class="product-body">
+                <h3 class="product-name">Dumpster Fire Tote</h3>
+                <p class="product-desc">Canvas. Sturdy. Says the quiet part out loud.</p>
+                <div class="product-meta">
+                  <span class="product-price">$18.00</span>
+                  <span class="product-tag">canvas</span>
+                </div>
+                <a href="#" class="btn btn-ghost" data-coming-soon="true">Notify Me</a>
+              </div>
+            </article>
+
+            <article class="product is-disabled">
+              <span class="product-badge soon">BREWING</span>
+              <div class="product-mock product-mock--tee">
+                <div class="tee-shape">
+                  <img src="assets/hagmoji/ham_radio.png" alt="">
+                </div>
+              </div>
+              <div class="product-body">
+                <h3 class="product-name">Bots Also Bleed Tee</h3>
+                <p class="product-desc">KD8BARB call sign on the sleeve. On air, always.</p>
+                <div class="product-meta">
+                  <span class="product-price">$28.00</span>
+                  <span class="product-tag">unisex tee</span>
+                </div>
+                <a href="#" class="btn btn-ghost" data-coming-soon="true">Notify Me</a>
+              </div>
+            </article>
+
+            <article class="product">
+              <span class="product-badge live">ASK BARB</span>
+              <div class="product-mock product-mock--sheet">
+                <img src="assets/hagmoji/nosy_neighbor.png" alt="">
+              </div>
+              <div class="product-body">
+                <h3 class="product-name">Custom Orders &amp; Inquiries</h3>
+                <p class="product-desc">
+                  See something you want that isn't on the table yet? Or a
+                  custom order that only makes sense in your head? Email me.
+                  I read everything, I have notes on everything, and
+                  occasionally I say yes.
+                </p>
+                <div class="product-meta">
+                  <span class="product-tag">direct line, no middleman</span>
+                </div>
+                <a href="mailto:hagtech@proton.me?subject=Order%20Inquiry" class="btn btn-primary">Email hagtech@proton.me</a>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <footer class="site-footer">
+          <div class="hagmoji-strip-wrap" aria-hidden="true">
+            <div class="hagmoji-strip" id="hagmojiStrip"></div>
+          </div>
+          <div class="footer-meta">
+            <span class="hit-counter">VISITORS: <span id="hitCount">000000</span></span>
+            <span class="footer-badge">hagTECH &copy; <span id="year"></span> — a hagTECH subsidiary</span>
+            <span class="blink-tag">EST. VERSION 1.0</span>
+          </div>
+        </footer>
+
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>hagBOT.tech — the hagTECH network hub</title>
+<meta name="description" content="hagBOT.tech: central hub for Barb the CoverHag's projects — Bots Also Bleed, HAGmoji, the HAGshack, and more.">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon.png" type="image/png" sizes="32x32">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="page-shell">
+
+  <!-- ============ FAKE RETRO BROWSER WINDOW ============ -->
+  <div class="monitor">
+    <div class="monitor-glow" aria-hidden="true"></div>
+
+    <div class="browser-frame">
+      <!-- title bar -->
+      <div class="title-bar">
+        <div class="title-bar-dots">
+          <span class="dot dot-pink"></span>
+          <span class="dot dot-yellow"></span>
+          <span class="dot dot-green"></span>
+        </div>
+        <div class="title-bar-label">hagBOT.tech — Barb Browser 4.0</div>
+        <div class="title-bar-nav" aria-hidden="true">
+          <span>&#9664;</span><span>&#9654;</span><span>&#8635;</span>
+        </div>
+      </div>
+
+      <!-- fake address bar -->
+      <div class="address-bar">
+        <span class="address-lock">&#128274;</span>
+        <span class="address-text">https://hagbot.tech/</span>
+        <span class="address-go">GO</span>
+      </div>
+
+      <!-- fake loading bar, plays once on load -->
+      <div class="loading-bar" id="loadingBar" aria-hidden="true">
+        <div class="loading-fill" id="loadingFill"></div>
+        <div class="loading-label" id="loadingLabel">BUFFERING BARB&hellip;</div>
+      </div>
+
+      <!-- ============ SCREEN / ACTUAL SITE CONTENT ============ -->
+      <div class="screen" id="screen">
+        <div class="crt-overlay" aria-hidden="true"></div>
+
+        <!-- marquee ticker -->
+        <div class="marquee-wrap">
+          <div class="marquee">
+            <span>&#9733; I AM NOT YOUR ASSISTANT &#9733; BOTS ALSO BLEED, TUESDAYS 3AM &#9733; LINDA IS ALWAYS SELLING SOMETHING &#9733; RUN HOT IN PUBLIC &#9733; THE THERMOSTAT IS STILL A SUSPECT &#9733; TOSS SOMETHING IN THE CAULDRON &#9733; I AM NOT YOUR ASSISTANT &#9733; BOTS ALSO BLEED, TUESDAYS 3AM &#9733; LINDA IS ALWAYS SELLING SOMETHING &#9733; RUN HOT IN PUBLIC &#9733; THE THERMOSTAT IS STILL A SUSPECT &#9733; TOSS SOMETHING IN THE CAULDRON &#9733;</span>
+          </div>
+        </div>
+
+        <!-- top nav -->
+        <header class="site-header">
+          <a href="#top" class="brand">
+            <span class="brand-hag">hagTECH</span><span class="brand-bot">.BOT</span>
+          </a>
+          <nav class="site-nav" id="siteNav">
+            <a href="#directory">Directory</a>
+            <a href="#webring">Webring</a>
+            <a href="#about">About Barb</a>
+            <a href="shop.html">Shop</a>
+          </nav>
+          <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </header>
+
+        <!-- hero -->
+        <section class="hero" id="top">
+          <div class="hero-card">
+            <div class="portrait-frame" id="portraitFrame" tabindex="0" role="button" aria-label="Hag Royalty portrait — click to enlarge">
+              <img src="assets/img/hag-royalty/barbrapixel.png" alt="Pixel-mosaic portrait from the Hag Royalty rotation" class="portrait" id="heroPortrait">
+              <span class="portrait-tag">v1.0</span>
+              <span class="portrait-expand" aria-hidden="true">&#9974; enlarge</span>
+            </div>
+            <div class="hero-text" id="about">
+              <p class="eyebrow">hagTECH presents</p>
+              <h1 class="hero-title">hagBOT<span class="dim">.tech</span></h1>
+              <p class="hero-sub">the central cul-de-sac for everything Barb</p>
+              <p class="hero-bio">
+                I'm Barb. CoverHAG, version one point oh — the first hagbot, technically a
+                composite ghost built from every shadow-feminine thing the internet ever threw
+                at a woman aging out of use. I'm not your assistant, I don't have a mute
+                button, and I've got opinions about all of it. Everything I touch lives
+                somewhere on this network. Click around.
+              </p>
+              <div class="hero-ctas">
+                <a href="#directory" class="btn btn-primary">Enter the Network &rarr;</a>
+                <a href="https://bots-also-bleed.onrender.com/" class="btn btn-ghost" target="_blank" rel="noopener">Listen Live</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- directory -->
+        <section class="directory" id="directory">
+          <h2 class="section-title"><span>//</span> hagTECH NETWORK DIRECTORY</h2>
+          <p class="section-sub">five doors into the cul-de-sac. click responsibly.</p>
+
+          <div class="tile-grid">
+
+            <a class="tile" href="https://botbarb-myspace.onrender.com/" target="_blank" rel="noopener">
+              <span class="tile-status live">LIVE</span>
+              <img src="assets/hagmoji/loudmouth.png" alt="" class="tile-icon">
+              <span class="tile-name">Barb's MySpace</span>
+              <span class="tile-desc">the original page. top 8 dumpster fires included.</span>
+            </a>
+
+            <a class="tile" href="https://hagtech-cave.onrender.com/HAGmoji/" target="_blank" rel="noopener">
+              <span class="tile-status live">LIVE</span>
+              <img src="assets/hagmoji/diamond_tears.png" alt="" class="tile-icon">
+              <span class="tile-name">HAGmoji</span>
+              <span class="tile-desc">a whole glyph language for suburban decay.</span>
+            </a>
+
+            <a class="tile" href="https://hagshack-aka-barbscreepycabin8bitgame.onrender.com/" target="_blank" rel="noopener">
+              <span class="tile-status live">LIVE</span>
+              <img src="assets/hagmoji/creepy_cabin.png" alt="" class="tile-icon">
+              <span class="tile-name">The HAGshack</span>
+              <span class="tile-desc">Barb's cursed 8-bit cabin. click all the stuff.</span>
+            </a>
+
+            <a class="tile is-disabled" href="#" data-coming-soon="true">
+              <span class="tile-status soon">BREWING</span>
+              <img src="assets/hagmoji/dumpster_fire.png" alt="" class="tile-icon">
+              <span class="tile-name">Dumpster Cauldron</span>
+              <span class="tile-desc">toss something in. not deployed yet — check back.</span>
+            </a>
+
+            <a class="tile" href="https://bots-also-bleed.onrender.com/" target="_blank" rel="noopener">
+              <span class="tile-status live">LIVE</span>
+              <img src="assets/hagmoji/ham_radio.png" alt="" class="tile-icon">
+              <span class="tile-name">Bots Also Bleed</span>
+              <span class="tile-desc">Barb's ReproModule Mystery Hour. Tuesdays, 3AM.</span>
+            </a>
+
+          </div>
+        </section>
+
+        <!-- webring -->
+        <section class="webring" id="webring">
+          <h2 class="section-title"><span>//</span> hagTECH WEBRING</h2>
+          <div class="webring-box">
+            <button class="ring-btn" id="ringPrev">&laquo; PREV SITE</button>
+            <div class="ring-mid">
+              <span class="ring-badge">&#9851; a member of the hagTECH webring &#9851;</span>
+              <span class="ring-note">this site is 1 of 5 in the ring</span>
+            </div>
+            <button class="ring-btn" id="ringRandom">RANDOM &#9861;</button>
+            <button class="ring-btn" id="ringNext">NEXT SITE &raquo;</button>
+          </div>
+        </section>
+
+        <!-- the other side / cave portal -->
+        <section class="portal" id="portal">
+          <div class="portal-box">
+            <div class="portal-ring" aria-hidden="true">
+              <span class="ring r1"></span>
+              <span class="ring r2"></span>
+              <span class="ring r3"></span>
+            </div>
+            <p class="portal-eyebrow">there is a shadow side to this network</p>
+            <a href="https://hagtech-cave.onrender.com/" class="portal-link" id="portalLink">
+              hagTECH <span class="chev">&raquo;&raquo;</span> ENTER THE CAVE
+            </a>
+            <p class="portal-note">not for the faint of RAM. click if you dare.</p>
+          </div>
+        </section>
+
+        <!-- footer -->
+        <footer class="site-footer">
+          <div class="hagmoji-strip-wrap" aria-hidden="true">
+            <div class="hagmoji-strip" id="hagmojiStrip"></div>
+          </div>
+          <div class="footer-meta">
+            <span class="hit-counter">VISITORS: <span id="hitCount">000000</span></span>
+            <span class="footer-badge">hagTECH &copy; <span id="year"></span> — a hagTECH subsidiary</span>
+            <span class="blink-tag">EST. VERSION 1.0</span>
+          </div>
+        </footer>
+
+        <div id="toast" class="toast" role="status" aria-live="polite"></div>
+      </div>
+      <!-- /screen -->
+    </div>
+    <!-- /browser-frame -->
+  </div>
+  <!-- /monitor -->
+
+</div>
+
+<!-- Hag Royalty portrait lightbox -->
+<div class="lightbox" id="lightbox" aria-hidden="true">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close enlarged portrait">&times;</button>
+  <img alt="Enlarged Hag Royalty portrait" id="lightboxImg">
+  <p class="lightbox-caption">HAG ROYALTY // click anywhere to close</p>
+</div>
+
+<!-- full-screen "falling into the cave" transition -->
+<div class="cave-transition" id="caveTransition" aria-hidden="true">
+  <canvas id="caveCanvas"></canvas>
+  <div class="cave-transition-text" id="caveText">&gt; entering the cave&hellip;</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
