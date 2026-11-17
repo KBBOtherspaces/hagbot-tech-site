@@ -182,18 +182,26 @@
     { name: "Barb's MySpace",   url: "https://botbarb-myspace.onrender.com/" },
     { name: "HAGmoji",          url: "https://hagtech-cave.onrender.com/HAGmoji/" },
     { name: "The HAGshack",     url: "https://hagshack-aka-barbscreepycabin8bitgame.onrender.com/" },
-    { name: "Bots Also Bleed",  url: "https://bots-also-bleed.onrender.com/" }
+    { name: "Bots Also Bleed",  url: "https://bots-also-bleed.onrender.com/" },
+    { name: "Barb's Ars Notoria", url: "ars-notoria.html", local: true }
     // Dumpster Cauldron omitted from the ring until it's deployed
   ];
 
+  /* Pages on this same site (local: true) open in the same tab, like a
+     normal link; other sites open in a new tab. */
+  function openRingSite(site) {
+    if (site.local) window.location.href = site.url;
+    else window.open(site.url, "_blank", "noopener");
+  }
+
   /* This page is a ring member too: it sits at position 0 and RING_SITES
-     holds the other four in order, so the ring is 5 long. NEXT lands on
+     holds the other five in order, so the ring is 6 long. NEXT lands on
      RING_SITES[0], PREV wraps around to the last entry. */
   function goToRingOffset(offset) {
     var ringLength = RING_SITES.length + 1; // +1 for this page
     var i = ((offset % ringLength) + ringLength) % ringLength;
     if (i === 0) return; // wrapped all the way back to this page
-    window.open(RING_SITES[i - 1].url, "_blank", "noopener");
+    openRingSite(RING_SITES[i - 1]);
   }
 
   var ringPrev = document.getElementById("ringPrev");
@@ -205,7 +213,7 @@
   if (ringRandom) {
     ringRandom.addEventListener("click", function () {
       var i = Math.floor(Math.random() * RING_SITES.length);
-      window.open(RING_SITES[i].url, "_blank", "noopener");
+      openRingSite(RING_SITES[i]);
     });
   }
 
